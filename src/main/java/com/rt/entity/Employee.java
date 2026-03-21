@@ -2,13 +2,7 @@ package com.rt.entity;
 
 import java.time.LocalDate;
 
-import javax.persistence.Column;
-import javax.persistence.Entity;
-import javax.persistence.GeneratedValue;
-import javax.persistence.GenerationType;
-import javax.persistence.Id;
-import javax.persistence.Table;
-
+import jakarta.persistence.*;
 import org.springframework.format.annotation.DateTimeFormat;
 
 import lombok.AllArgsConstructor;
@@ -37,4 +31,6 @@ public class Employee {
 	@Column(name = "isdelete")
 	private boolean isDelete;
 
+	@Column (name="salary")
+	private Double salary;
 }
